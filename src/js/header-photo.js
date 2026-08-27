@@ -108,10 +108,14 @@ photoHeader.innerHTML = `
 
 <h1 class="headerTxt" style="color:#8b8e91;" title="Skymyr Media">
     <div class="headerBorder">
-  <a href="photo.html">
-    <span class="logoGlowRGB">SkyMyr Media</span>
-  </a>
-  </div>
+    <a href="photo.html">
+        <span class="logoGlowRGB">
+            <img class="headerIMG" alt="Schuyler Meyer" src="./src/img/SMLogoSigT.png">
+            <br>
+            SkyMyr Media
+        </span>
+    </a>
+    </div>
 </h1>
 <hr class="rounded">
 
