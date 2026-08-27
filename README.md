@@ -2,10 +2,10 @@
 
 README Last Updated September 2021
 
-Website Last Updated April 2024
+Website Last Updated August 2026
 
 
-Website - Schuyler Meyer &#169; 2019-2024
+Website - Schuyler Meyer &#169; 2019-2026
 
 View here: https://www.schuylermeyer.com/ 
 
