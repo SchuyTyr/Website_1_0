@@ -110,7 +110,7 @@ photoHeader.innerHTML = `
     <div class="headerBorder">
     <a href="photo.html">
         <span class="logoGlowRGB">
-            <img class="headerIMG" alt="Schuyler Meyer" src="./src/img/SMLogoSigT.png">
+            <img class="headerIMG" alt="Schuyler Meyer" src="https://www.schuylermeyer.com/src/img/SMLogoSigT.png">
             <br>
             SkyMyr Media
         </span>
