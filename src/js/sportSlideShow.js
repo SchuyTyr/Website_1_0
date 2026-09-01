@@ -32,6 +32,14 @@ function resetShuffledIndexes() {
     slideshowIndex = 0;
 }
 
+function getExif(img) {
+    EXIF.getData(img, function () {
+        if (EXIF.getTag(this, "ImageDescription") !== "undefined") {
+            imgTitle = EXIF.getTag(this, "ImageDescription");
+        }
+    });
+}
+
 function showSlideshowImage(index) {
     if (!slideshowImages.length) return;
     if (index >= shuffledIndexes.length) {
@@ -40,11 +48,18 @@ function showSlideshowImage(index) {
     }
     slideshowIndex = index;
     const img = slideshowImages[shuffledIndexes[slideshowIndex]];
+
+    getExif(img);
+
     slideshowMain.src = img.src;
-    slideshowMain.alt = img.alt || '';
+    slideshowMain.title = img.title;
+    slideshowMain.alt = img.alt;
     // Optionally set caption from title or alt
+    
+    //let captionDiv = document.getElementById('slideCaption');
     if (captionDiv) {
-        captionDiv.textContent = img.title || img.alt || '';
+        //captionDiv.textContent = imgElement.title;
+        captionDiv.innerHTML = "<span>" + img.title + "</span>";
     }
 }
 

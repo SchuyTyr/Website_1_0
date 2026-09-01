@@ -241,9 +241,10 @@
 
 window.setCaptionForSlide = function (imgElement) {
     // Example: set caption in a div with id="slideCaption"
-    const captionDiv = document.getElementById('slideCaption');
+    let captionDiv = document.getElementById('slideCaption');
     if (captionDiv) {
-        captionDiv.textContent = imgElement.title || imgElement.alt || '';
+        //captionDiv.textContent = imgElement.title;
+        captionDiv.innerHTML = "<span>" + imgElement.title + "</span>";
     }
 };
 

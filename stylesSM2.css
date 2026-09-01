@@ -1925,7 +1925,7 @@ hr.rounded {
  	-webkit-appearance: none;
 }
 
-#photoText, .photoTextDescr, #photoTextCapt {
+#photoText, .photoTextDescr, #photoTextCapt, .photoSlideCapt {
 	color: var(--main_headerText_color);
 	font-size: 18px;
 	font-family: 'Merienda', cursive;
@@ -1984,6 +1984,24 @@ hr.rounded {
 	/*text-decoration: overline;*/
 	/*border-top: solid 1px var(--main_headerText_color);*/
 	/*border-bottom: solid 1px var(--main_headerText_color);*/
+	border: solid 1px var(--main_subText_color);
+	padding: 12px;
+	padding-bottom: 8px;
+	padding-top: 8px;
+	line-height: 2;
+}
+
+.photoSlideCapt {
+    width: 75%;
+    margin-top: 1.5vh;
+    margin-bottom: 6vh;
+}
+
+.photoSlideCapt span {
+	background-color: black;
+	box-shadow: 0 0 4px 4px #000000, 0 2px 24px 4px #436ff3;
+	-webkit-box-shadow: 0 0 4px 4px #000000, 0 2px 24px 4px #436ff3;
+	-webkit-appearance: none;
 	border: solid 1px var(--main_subText_color);
 	padding: 12px;
 	padding-bottom: 8px;
@@ -2140,10 +2158,12 @@ hr.rounded {
 
 /* Slideshow */
 .sportFullContainer {
-	display: block;
-	margin-left: auto;
-	margin-right: auto;
-	/*background: #ffffff;*/
+    display: block;
+    /*height: 800px;*/
+	width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
 }
 
 #slideshowMain {
@@ -5218,6 +5238,12 @@ model-viewer > #ar-prompt > img {
 	.menuIcon {
 		width: 48px;
 	}
+	#slideshowMain {
+		height: 300px;
+		/*width: 50%;*/
+		margin-left: auto;
+		margin-right: auto;
+	}
 }
 
 @media screen and (max-width: 1020px) {
@@ -5619,6 +5645,16 @@ model-viewer > #ar-prompt > img {
 		padding-bottom: 0;
 		border-bottom: 0;
 	}
+	#slideshowMain {
+		height: 200px;
+	}
+	.photoSlideCapt {
+		line-height: 3;
+		margin-bottom: 4vh;
+	}
+	.photoSlideCapt span {
+		box-shadow: rgb(0, 0, 0) 0px 0px 2px 4px, rgb(67, 111, 243) 0px 0px 0px 0px;
+	}
 }
 
 @media screen and (max-width: 600px) {
@@ -5877,6 +5913,10 @@ model-viewer > #ar-prompt > img {
 	}
 	.SCinnerContainer {
 		/*min-width: 0%;*/
+	}
+	#slideshowMain {
+		height: auto;
+		width: 90%;
 	}
 }
 @media screen and (max-width: 400px) {
