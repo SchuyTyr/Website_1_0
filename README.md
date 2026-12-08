@@ -28,7 +28,3 @@ This repository also includes some other websites that I have created (in additi
 They are all under the "schuylermeyer.com" domain.
 
 -------------------------------------
-
-Hosted by:
-
-[![Netlify Status](https://api.netlify.com/api/v1/badges/5b951c0e-7f0d-4935-810f-170912dc98d3/deploy-status)](https://app.netlify.com/sites/schuylermeyer/deploys)
